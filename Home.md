@@ -28,6 +28,9 @@ In Vanilla, AI who know about a mine will do their best to not stand on it. Mine
 
 During placement, the mines are disabled simulation due to the mine knowledge seemingly being heavily slowed on a server. When either the group is done building the minefield, are all dead, are out of mines or the fail-safe clause activates, the mines will enable simulation and become armed. This should give sufficient time for the side to recognise the mines exist.
 
+### Exclusion Zones:
+When an objective is created or a minefield actually laid, the system will create an exclusion zone around it to prevent further minefields from being placed on the same position. This is what PERSIST will actually record in order to make sure the AI remembers they built a minefield on that location last time. Exclusion zones (with the exception of permanent ones placed by the Exclusion Zone module) will be removed if there are no longer enough mines in the exclusion zone area, allowing the AI to rebuild a minefield once defused or destroyed.
+
 ### Mod Compatibility:
 DAM has integral support for LAMBs and ACE. The Minefield groups will automatically disable LAMBs systems on them to allow them to place mines easier, and if using ACE then the AI will consider vanilla IEDs as eligble mines to be placed using an exception system. They will also consider Large IEDs as anti-tank mines capable of damaging vehicles. This mod is compatiable with PERSIST, and will save both the minefields themselves if configured correctly but also save the exclusion zone around the minefield that prevents the AI from endlessly building minefields in the same spot. Modded mines should be compatiable if they follow similar naming schemes to ArmA 3 Vanilla or SOG PF mines. Punjis, tripwires and proximity claymores are all functional.
 
