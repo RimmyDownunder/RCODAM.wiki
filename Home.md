@@ -2,6 +2,8 @@ A mod that allows the AI to dynamically lay minefields in both defensive and har
 
 [Video explaining DAM](https://www.youtube.com/watch?v=f3JZVhqHOZg)
 
+[Demo Mission for DAM](https://mega.nz/file/zm5Aga5C#cm2CbMsRF4XGUmft4JjnTBiyB4mCvYr3kMQ-Ryqf6S4)
+
 I really wanted to get the AI able to utilize yet another tool in the arsenal of warfare that allowed for the AI to pose a greater threat without just increasing their numbers. Combine this with my PERSIST mod, and AI are able to lay minefields that last many operations into the future. A field of punji traps may only be noticed when your squad finally stumbles into them weeks later.
 
 ## DYNAMIC AI MINEFIELDS CORE FEATURES:
